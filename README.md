@@ -3,7 +3,7 @@
 I'm Sukanthen (a.k.a SUKAN), a Machine Learning Engineer, currently working as a Consultant to Nautilus Principle-Qatar and BeeRelevant-Belgium. <br>
 
 ### About Me
-I am from Nagapattinam, India, currently living and working in Coimbatore! 👋
+I am from India, currently living and working in Coimbatore! 👋
 
 - 🔭 I’m currently working on Cool Machine Learning, Data Science, and Python programming projects in the Healthcare domain.
 - 🌍 I’m currently learning everything required to be the best Engineer.
