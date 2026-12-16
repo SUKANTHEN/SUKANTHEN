@@ -1,83 +1,115 @@
-## Hi there !! Good to see you 👋
+# Hey, I'm Sukanthen! 👋
 
-I'm Sukanthen (a.k.a SUKAN), a Machine Learning Engineer, currently working as a Consultant to Nautilus Principle-Qatar and BeeRelevant-Belgium. <br>
+### Data Scientist | AI Engineer | Python Developer
 
-### About Me
-I am from India, currently living and working in Coimbatore! 👋
+Building intelligent systems, scalable ML solutions, and AI-powered applications that solve real-world problems.
 
-- 🔭 I’m currently working on Cool Machine Learning, Data Science, and Python programming projects in the Healthcare domain.
-- 🌍 I’m currently learning everything required to be the best Engineer.
-- 🚀 On a mission to make this world a safe, secure, healthy, and knowledgeful place!
-- 👯 I’m looking to collaborate on new, innovative, and crazy ideas that will help me make millions 💸.
-- 💬 Ask me about AI / ML / Data Science and how to Self-learn.
-- ⚡ Fun fact: I wake up from sleep and start working on ideas that I dream about!
+📍 Coimbatore, India 🇮🇳
 
 ---
 
-### ✉️ Find me on:
+## 🚀 About Me
+
+I'm **Sukanthen (SUKAN)**, a Machine Learning Engineer passionate about transforming complex problems into intelligent, scalable software solutions.
+
+Currently consulting for **Deloitte USI through IBU Consulting**, working on enterprise AI and data-driven solutions.
+
+Previously worked on the **Labour Market Information System (LMIS)** for the Ministry of Labour, Qatar, contributing to data science and AI-driven labour market intelligence.
+
+- 🔭 Working on Machine Learning, AI Engineering, NLP, and Generative AI.
+- 🧠 Exploring LLMs, Agentic AI, RAG, MLOps, and scalable AI architectures.
+- 💻 Passionate about Python, software engineering, and production-grade ML systems.
+- 🌍 Interested in Healthcare, Finance, Gaming, and intelligent automation.
+- 🚀 Always experimenting, building, learning, and turning ideas into products.
+
+> "I don't just want to build models. I want to build systems that make a difference."
+
+---
+
+## 💼 Professional Journey
+
+| Organization / Project | Experience |
+|---|---|
+| **Deloitte USI** (via IBU Consulting) | Enterprise AI & Data Science Consulting |
+| **Ministry of Labour, Qatar** | Labour Market Information System (LMIS) |
+| **Healthcare AI Projects** | ML, NLP & Intelligent Automation |
+
+---
+
+## 🧰 Technology Stack
+
+### Programming & Data Engineering
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### AI, Machine Learning & NLP
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![OpenAI](https://img.shields.io/badge/GenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+### Databases, Cloud & Infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+---
+
+## 🧪 Areas of Interest
+
+- **Artificial Intelligence:** Generative AI, Agentic AI, LLMs, RAG.
+- **Machine Learning:** Supervised & Unsupervised Learning, Predictive Analytics.
+- **Natural Language Processing:** Embeddings, Semantic Search, Information Extraction.
+- **MLOps & Engineering:** Model Deployment, CI/CD, APIs, Docker.
+- **Data Science:** Statistical Modelling, Forecasting, Feature Engineering.
+
+---
+
+## 📊 GitHub Analytics
 
 <p align="center">
- <a href="https://www.linkedin.com/in/sukanchamp" target="_blank" rel="noopener noreferrer"> 
-   <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" alt="LinkedIn" height="40" style="vertical-align:top; margin:4px">
- </a>
- <a href="mailto:sukanthen1999@gmail.com"> 
-   <img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" alt="Gmail" height="40" style="vertical-align:top; margin:4px">
- </a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SUKANTHEN&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUKANTHEN&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=SUKANTHEN&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-### Languages:
+## 🌐 Let's Connect
 
-<img align="left" alt="Python3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" /> 
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" /> <br>
+I'm always interested in connecting with engineers, researchers, founders, and people building interesting things.
 
----
-
-### Technologies:
-Machine Learning, Deep Learning, Reinforcement Learning, Data Science and Analytics, Software Engineering (Python Developer), Cloud Computing (AWS)
-
----
-
-### Passionate Domains:
-Healthcare 🩺, Gaming 🎮, Finance 💵
-
----
-### GitHub Stats
 <p align="left">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=SUKANTHEN&theme=radical&show_icons=true&count_private=true&text_color=00E7FF&border_color=7B75CC" height="165" />
+  <a href="https://www.linkedin.com/in/sukanchamp/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUKANTHEN&layout=compact&theme=radical&bg_color=141321&text_color=00E7FF&border_color=7B75CC" height="165">
+  <a href="mailto:sukanthen1999@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</p>
-
----
-
-### GitHub Contributions
-<p align="left">
-  <a href="https://git.io/streak-stats">
-    <img src="http://github-readme-streak-stats.herokuapp.com?user=SUKANTHEN&theme=radical&dates=F8D847&currStreakNum=00E7FF&currStreakLabel=00E7FF&border=7B75CC">
+  <a href="https://twitter.com/sukanthen">
+    <img src="https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
 </p>
 
 ---
 
-### Pull Request Stats
-<p align="left">
-  <a href="https://github.com/SUKANTHEN">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SUKANTHEN&theme=radical" alt="GitHub Profile Summary">
-  </a>
+<p align="center">
+  <i>Building. Breaking. Learning. Rebuilding. 🚀</i>
 </p>
 
----
-
-### Visitors Count
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=SUKANTHEN.SUKANTHEN)
-
----
-
-### Social Links
-- [Twitter](https://twitter.com/sukanthen)
-- [LinkedIn](https://www.linkedin.com/in/sukanchamp/)
+<p align="center">
+  ⭐ If you find something interesting in my repositories, feel free to star them!
+</p>
